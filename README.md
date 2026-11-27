@@ -29,3 +29,4 @@ https://abababala.github.io/Political-party-proposal/admin.html and sign in with
 - No member logins or ID verification: this is a static site. The member form only sends entries to your form service.
 - The full list of Nigerian LGAs is not built in. You enter the LGAs the office covers.
 - Fonts load from Google Fonts. Maps use OpenStreetMap.
+ 
