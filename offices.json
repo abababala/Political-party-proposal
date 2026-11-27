@@ -1,0 +1,30 @@
+{
+  "items": [
+    {
+      "name": "Zonal Secretariat (placeholder)",
+      "level": "Zone",
+      "lga": "",
+      "address": "Placeholder address, town",
+      "hours": "Mon to Fri, 9am to 4pm",
+      "phone": "08000000000",
+      "email": "",
+      "lat": "9.0765",
+      "lng": "7.3986",
+      "map_link": "",
+      "note": "Placeholder coordinates. Replace with your office location."
+    },
+    {
+      "name": "LGA One Office (placeholder)",
+      "level": "LGA",
+      "lga": "LGA One",
+      "address": "Placeholder address",
+      "hours": "",
+      "phone": "",
+      "email": "",
+      "lat": "9.0865",
+      "lng": "7.4086",
+      "map_link": "",
+      "note": ""
+    }
+  ]
+}

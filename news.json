@@ -1,0 +1,14 @@
+{
+  "items": [
+    {
+      "title": "Placeholder statement",
+      "date": "2026-11-26",
+      "category": "Statement",
+      "featured": true,
+      "image": "",
+      "summary": "A one-line summary.",
+      "body": "Full text goes here.",
+      "link": ""
+    }
+  ]
+}

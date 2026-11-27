@@ -1,0 +1,917 @@
+backend:
+  name: github
+  repo: abababala/Political-party-proposal
+  branch: main
+media_folder: assets/uploads
+public_folder: assets/uploads
+locale: en
+collections:
+- name: site
+  label: Site
+  files:
+  - name: settings
+    label: Settings and content
+    file: settings.json
+    format: json
+    fields:
+    - name: site
+      label: Party and office
+      widget: object
+      required: false
+      collapsed: true
+      fields:
+      - name: title
+        label: Title
+        widget: Browser tab title
+        required: false
+      - name: party
+        label: Party
+        widget: Party name
+        required: false
+      - name: office
+        label: Office
+        widget: Office name, e.g. Zonal Secretariat
+        required: false
+      - name: logo
+        label: Logo
+        widget: image
+        required: false
+      - name: favicon
+        label: Favicon
+        widget: image
+        required: false
+      - name: country_code
+        label: Country code
+        widget: Phone country code
+        required: false
+        hint: 234 for Nigeria. Used to build WhatsApp links from numbers starting with 0.
+    - name: theme
+      label: 'Look: colors, fonts, spacing'
+      widget: object
+      required: false
+      collapsed: true
+      fields:
+      - name: ink
+        label: Text and rules
+        widget: color
+        required: false
+        enableAlpha: false
+      - name: paper
+        label: Page background
+        widget: color
+        required: false
+        enableAlpha: false
+      - name: alt
+        label: Tinted background
+        widget: color
+        required: false
+        enableAlpha: false
+      - name: primary
+        label: Primary color
+        widget: color
+        required: false
+        enableAlpha: false
+      - name: accent
+        label: Accent color
+        widget: color
+        required: false
+        enableAlpha: false
+      - name: display_font
+        label: Headline font
+        widget: select
+        required: false
+        options:
+        - Big Shoulders Display
+        - Anton
+        - Oswald
+        - Bebas Neue
+        - Archivo Black
+        - Playfair Display
+        - Fraunces
+        - DM Serif Display
+        - Libre Franklin
+      - name: body_font
+        label: Body font
+        widget: select
+        required: false
+        options:
+        - Newsreader
+        - Source Serif 4
+        - Lora
+        - Work Sans
+        - Inter
+        - Libre Franklin
+      - name: display_weight
+        label: Headline weight
+        widget: select
+        required: false
+        options:
+        - '400'
+        - '700'
+        - '900'
+      - name: base_size
+        label: Base text size (px)
+        widget: number
+        required: false
+        value_type: float
+        min: 15
+        max: 22
+        step: 1
+      - name: content_width
+        label: Content width (px)
+        widget: number
+        required: false
+        value_type: float
+        min: 900
+        max: 1500
+        step: 20
+      - name: radius
+        label: Corner roundness (px)
+        widget: number
+        required: false
+        value_type: float
+        min: 0
+        max: 20
+        step: 1
+      - name: button_style
+        label: Buttons
+        widget: select
+        required: false
+        options:
+        - solid
+        - outline
+        - accent
+      - name: header_sticky
+        label: Header stays at top
+        widget: boolean
+        required: false
+        default: true
+      - name: motion
+        label: Animations on
+        widget: boolean
+        required: false
+        default: true
+    - name: maintenance
+      label: Coming soon mode
+      widget: object
+      required: false
+      collapsed: true
+      fields:
+      - name: enabled
+        label: Hide site behind a message
+        widget: boolean
+        required: false
+        default: false
+      - name: message
+        label: text
+        widget: Message
+        required: false
+        hint: Add ?preview=1 to the site address to still see the real site.
+    - name: notices
+      label: Notice board (pinned at top)
+      widget: list
+      required: false
+      fields:
+      - name: text
+        label: text
+        widget: Notice
+        required: false
+      - name: link
+        label: Link
+        widget: Link
+        required: false
+      - name: level
+        label: Style
+        widget: select
+        required: false
+        options:
+        - normal
+        - urgent
+      - name: start
+        label: Start
+        widget: Show from
+        required: false
+        hint: 'Format: 2027-01-15T16:00:00+01:00'
+      - name: end
+        label: End
+        widget: Hide after
+        required: false
+        hint: 'Format: 2027-01-15T16:00:00+01:00'
+      summary: '{{text}}'
+      hint: Leave dates empty to show always.
+    - name: utility
+      label: Top bar contact
+      widget: object
+      required: false
+      collapsed: true
+      fields:
+      - name: phone
+        label: Phone
+        widget: Phone
+        required: false
+      - name: email
+        label: Email
+        widget: Email
+        required: false
+      - name: social
+        label: Social links
+        widget: list
+        required: false
+        fields:
+        - name: label
+          label: Label
+          widget: Name
+          required: false
+        - name: url
+          label: Url
+          widget: Link
+          required: false
+        summary: '{{label}}'
+    - name: cta
+      label: Header button
+      widget: object
+      required: false
+      collapsed: true
+      fields:
+      - name: enabled
+        label: Show button
+        widget: boolean
+        required: false
+        default: true
+      - name: label
+        label: Label
+        widget: Label
+        required: false
+      - name: link
+        label: Link
+        widget: Link
+        required: false
+    - name: hero
+      label: Hero
+      widget: object
+      required: false
+      collapsed: true
+      fields:
+      - name: style
+        label: Style
+        widget: select
+        required: false
+        options:
+        - label: Headline and LGA finder
+          value: split
+        - label: Headline only
+          value: type
+        - label: Background photo
+          value: photo
+      - name: kicker
+        label: Kicker
+        widget: Line above headline
+        required: false
+      - name: headline
+        label: Headline
+        widget: Headline
+        required: false
+      - name: subhead
+        label: text
+        widget: Subhead
+        required: false
+      - name: bg
+        label: Background color
+        widget: color
+        required: false
+        enableAlpha: false
+      - name: photo
+        label: Background photo
+        widget: image
+        required: false
+      - name: overlay
+        label: Photo darkness
+        widget: number
+        required: false
+        value_type: float
+        min: 0
+        max: 0.9
+        step: 0.05
+      - name: buttons
+        label: Buttons
+        widget: list
+        required: false
+        fields:
+        - name: label
+          label: Label
+          widget: Label
+          required: false
+        - name: link
+          label: Link
+          widget: Link
+          required: false
+          hint: '#join, #offices or a full web address'
+        - name: style
+          label: Style
+          widget: select
+          required: false
+          options:
+          - solid
+          - accent
+          - outline
+        summary: '{{label}}'
+    - name: finder
+      label: LGA finder (in hero)
+      widget: object
+      required: false
+      collapsed: true
+      fields:
+      - name: enabled
+        label: Show finder
+        widget: boolean
+        required: false
+        default: true
+      - name: title
+        label: Title
+        widget: Title
+        required: false
+      - name: helper
+        label: Helper
+        widget: Helper text
+        required: false
+      - name: button
+        label: Button
+        widget: Button label
+        required: false
+    - name: numbers
+      label: Numbers strip
+      widget: list
+      required: false
+      fields:
+      - name: number
+        label: Number
+        widget: Number
+        required: false
+      - name: label
+        label: Label
+        widget: Label
+        required: false
+      summary: '{{label}}'
+    - name: sections
+      label: 'Sections: order, on/off, look'
+      widget: list
+      required: false
+      fields:
+      - name: id
+        label: Section
+        widget: select
+        required: false
+        options:
+        - about
+        - structure
+        - directory
+        - offices
+        - news
+        - events
+        - documents
+        - join
+        - faq
+      - name: enabled
+        label: Show section
+        widget: boolean
+        required: false
+        default: true
+      - name: title
+        label: Title
+        widget: Title
+        required: false
+      - name: intro
+        label: text
+        widget: Short intro under title
+        required: false
+      - name: nav
+        label: Nav
+        widget: Menu label
+        required: false
+      - name: space
+        label: Spacing
+        widget: select
+        required: false
+        options:
+        - compact
+        - normal
+        - roomy
+      - name: width
+        label: Width
+        widget: select
+        required: false
+        options:
+        - narrow
+        - normal
+        - wide
+      - name: columns
+        label: Columns (card sections)
+        widget: number
+        required: false
+        value_type: float
+        min: 1
+        max: 5
+        step: 1
+      - name: tint
+        label: Tinted background
+        widget: boolean
+        required: false
+        default: false
+      - name: bg
+        label: Background color
+        widget: color
+        required: false
+        enableAlpha: false
+      - name: color
+        label: Text color
+        widget: color
+        required: false
+        enableAlpha: false
+      - name: image
+        label: Background photo
+        widget: image
+        required: false
+      summary: '{{title}}'
+      hint: Drag to reorder.
+    - name: coverage
+      label: 'Coverage: LGAs and levels'
+      widget: object
+      required: false
+      collapsed: true
+      fields:
+      - name: lga_label
+        label: Lga label
+        widget: Name for local areas
+        required: false
+        hint: LGA, Area Council, District...
+      - name: lgas
+        label: text
+        widget: LGAs covered, one per line
+        required: false
+        hint: Paste your list. These feed every filter, the finder and the member form.
+      - name: levels
+        label: text
+        widget: Party levels, one per line
+        required: false
+        hint: For example Zone, LGA, Ward.
+    - name: about
+      label: About the office
+      widget: object
+      required: false
+      collapsed: true
+      fields:
+      - name: body
+        label: text
+        widget: Text
+        required: false
+      - name: quote
+        label: Quote
+        widget: Pull quote
+        required: false
+      - name: image
+        label: Photo
+        widget: image
+        required: false
+    - name: structure
+      label: How the party is organized
+      widget: list
+      required: false
+      fields:
+      - name: name
+        label: Name
+        widget: Level
+        required: false
+      - name: desc
+        label: text
+        widget: What it does
+        required: false
+      summary: '{{name}}'
+    - name: directory
+      label: Directory settings
+      widget: object
+      required: false
+      collapsed: true
+      fields:
+      - name: show_search
+        label: Search box
+        widget: boolean
+        required: false
+        default: true
+      - name: show_lga
+        label: LGA filter
+        widget: boolean
+        required: false
+        default: true
+      - name: show_level
+        label: Level filter
+        widget: boolean
+        required: false
+        default: true
+      - name: layout
+        label: Layout
+        widget: select
+        required: false
+        options:
+        - cards
+        - rows
+    - name: forms
+      label: Forms
+      widget: object
+      required: false
+      collapsed: true
+      fields:
+      - name: join
+        label: Become a member form
+        widget: object
+        required: false
+        collapsed: true
+        fields:
+        - name: enabled
+          label: Show this form
+          widget: boolean
+          required: false
+          default: true
+        - name: intro
+          label: text
+          widget: Intro text
+          required: false
+        - name: button
+          label: Button
+          widget: Button label
+          required: false
+        - name: success
+          label: Success
+          widget: Thank you message
+          required: false
+        - name: endpoint
+          label: Endpoint
+          widget: Form endpoint URL
+          required: false
+          hint: Formspree URL or Google Apps Script URL. Leave empty until connected.
+        - name: format
+          label: Send as
+          widget: select
+          required: false
+          options:
+          - json
+          - form
+          hint: json for Formspree. form for Google Apps Script.
+        - name: fields
+          label: Form fields
+          widget: list
+          required: false
+          fields:
+          - name: label
+            label: Label
+            widget: Label
+            required: false
+          - name: name
+            label: Name
+            widget: Field key
+            required: false
+            hint: Short, no spaces, e.g. full_name
+          - name: type
+            label: Type
+            widget: select
+            required: false
+            options:
+            - text
+            - email
+            - tel
+            - textarea
+            - select
+            - lga
+            - checkbox
+            - date
+          - name: required
+            label: Required
+            widget: boolean
+            required: false
+            default: false
+          - name: options
+            label: Options
+            widget: Dropdown options
+            required: false
+            hint: Comma separated. Only for dropdown. The LGA type uses your coverage list.
+          summary: '{{label}}'
+    - name: faq
+      label: FAQ
+      widget: list
+      required: false
+      fields:
+      - name: q
+        label: Q
+        widget: Question
+        required: false
+      - name: a
+        label: text
+        widget: Answer
+        required: false
+      summary: '{{q}}'
+    - name: sticky
+      label: Mobile member button
+      widget: object
+      required: false
+      collapsed: true
+      fields:
+      - name: enabled
+        label: Show on phones
+        widget: boolean
+        required: false
+        default: true
+      - name: label
+        label: Label
+        widget: Label
+        required: false
+    - name: share
+      label: WhatsApp share link
+      widget: object
+      required: false
+      collapsed: true
+      fields:
+      - name: enabled
+        label: Show in footer
+        widget: boolean
+        required: false
+        default: true
+      - name: text
+        label: Text
+        widget: Message that goes with the link
+        required: false
+    - name: footer
+      label: Footer
+      widget: object
+      required: false
+      collapsed: true
+      fields:
+      - name: about
+        label: text
+        widget: About line
+        required: false
+      - name: contact
+        label: text
+        widget: Contact lines
+        required: false
+      - name: links
+        label: Links
+        widget: list
+        required: false
+        fields:
+        - name: label
+          label: Label
+          widget: Label
+          required: false
+        - name: url
+          label: Url
+          widget: Link
+          required: false
+        summary: '{{label}}'
+      - name: legal
+        label: text
+        widget: Legal text
+        required: false
+  - name: people
+    label: Leaders and directory
+    file: people.json
+    format: json
+    fields:
+    - name: items
+      label: People
+      widget: list
+      required: false
+      fields:
+      - name: name
+        label: Name
+        widget: Name
+        required: false
+      - name: role
+        label: Role
+        widget: Role
+        required: false
+      - name: level
+        label: Level
+        widget: select
+        required: false
+        options:
+        - Zone
+        - LGA
+        - Ward
+      - name: lga
+        label: Lga
+        widget: LGA
+        required: false
+        hint: Must match the LGA spelling in Coverage. Leave empty for zonal or state-level people.
+      - name: ward
+        label: Ward
+        widget: Ward
+        required: false
+      - name: photo
+        label: Photo
+        widget: image
+        required: false
+      - name: phone
+        label: Phone
+        widget: Phone
+        required: false
+      - name: whatsapp
+        label: Whatsapp
+        widget: WhatsApp number
+        required: false
+      - name: email
+        label: Email
+        widget: Email
+        required: false
+      - name: bio
+        label: text
+        widget: Short bio
+        required: false
+      - name: order
+        label: Sort order (1 first)
+        widget: number
+        required: false
+        value_type: float
+        min: 1
+        max: 999
+        step: 1
+      summary: '{{name}}, {{role}}'
+  - name: offices
+    label: Offices and map
+    file: offices.json
+    format: json
+    fields:
+    - name: items
+      label: Offices
+      widget: list
+      required: false
+      fields:
+      - name: name
+        label: Name
+        widget: Office name
+        required: false
+      - name: level
+        label: Level
+        widget: Level
+        required: false
+      - name: lga
+        label: Lga
+        widget: LGA
+        required: false
+        hint: Empty means it shows for every LGA.
+      - name: address
+        label: text
+        widget: Address
+        required: false
+      - name: hours
+        label: Hours
+        widget: Opening hours
+        required: false
+      - name: phone
+        label: Phone
+        widget: Phone
+        required: false
+      - name: email
+        label: Email
+        widget: Email
+        required: false
+      - name: lat
+        label: Lat
+        widget: Latitude
+        required: false
+        hint: In Google Maps, press and hold the spot, then copy the first number.
+      - name: lng
+        label: Lng
+        widget: Longitude
+        required: false
+        hint: The second number.
+      - name: map_link
+        label: Map link
+        widget: Custom directions link
+        required: false
+      - name: note
+        label: Note
+        widget: Note
+        required: false
+      summary: '{{name}}'
+  - name: news
+    label: News and statements
+    file: news.json
+    format: json
+    fields:
+    - name: items
+      label: Stories
+      widget: list
+      required: false
+      fields:
+      - name: title
+        label: Title
+        widget: Title
+        required: false
+      - name: date
+        label: Date
+        widget: Date
+        required: false
+        hint: YYYY-MM-DD
+      - name: category
+        label: Category
+        widget: Category
+        required: false
+      - name: featured
+        label: Feature at top
+        widget: boolean
+        required: false
+        default: false
+      - name: image
+        label: Photo
+        widget: image
+        required: false
+      - name: summary
+        label: text
+        widget: Summary
+        required: false
+      - name: body
+        label: text
+        widget: Full text
+        required: false
+      - name: link
+        label: Link
+        widget: Source link
+        required: false
+      summary: '{{title}}'
+  - name: events
+    label: Meetings and events
+    file: events.json
+    format: json
+    fields:
+    - name: items
+      label: Meetings and events
+      widget: list
+      required: false
+      fields:
+      - name: title
+        label: Title
+        widget: Title
+        required: false
+      - name: date
+        label: Date
+        widget: Date and time
+        required: false
+        hint: 'Format: 2027-01-15T16:00:00+01:00. Past events hide automatically.'
+      - name: location
+        label: Location
+        widget: Location
+        required: false
+      - name: text
+        label: text
+        widget: Details
+        required: false
+      - name: rsvp
+        label: Rsvp
+        widget: RSVP link
+        required: false
+      - name: map
+        label: Map
+        widget: Map link
+        required: false
+      - name: keep_past
+        label: Keep showing after the date
+        widget: boolean
+        required: false
+        default: false
+      summary: '{{title}}'
+  - name: documents
+    label: Document library
+    file: documents.json
+    format: json
+    fields:
+    - name: items
+      label: Documents
+      widget: list
+      required: false
+      fields:
+      - name: title
+        label: Title
+        widget: Title
+        required: false
+      - name: category
+        label: Category
+        widget: Type
+        required: false
+        hint: Constitution, Form, Manifesto, Press release...
+      - name: date
+        label: Date
+        widget: Date
+        required: false
+        hint: YYYY-MM-DD
+      - name: description
+        label: Description
+        widget: Short description
+        required: false
+      - name: file
+        label: file
+        widget: PDF or file
+        required: false
+      - name: link
+        label: Link
+        widget: Or link to a file elsewhere
+        required: false
+      summary: '{{title}}'

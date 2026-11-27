@@ -1,0 +1,43 @@
+{
+  "items": [
+    {
+      "name": "Placeholder Name",
+      "role": "Zonal Chairman",
+      "level": "Zone",
+      "lga": "",
+      "ward": "",
+      "photo": "",
+      "phone": "08000000000",
+      "whatsapp": "08000000000",
+      "email": "",
+      "bio": "Short bio goes here.",
+      "order": 1
+    },
+    {
+      "name": "Placeholder Name",
+      "role": "LGA Chairman",
+      "level": "LGA",
+      "lga": "LGA One",
+      "ward": "",
+      "photo": "",
+      "phone": "08000000000",
+      "whatsapp": "",
+      "email": "",
+      "bio": "",
+      "order": 2
+    },
+    {
+      "name": "Placeholder Name",
+      "role": "Ward Chairman",
+      "level": "Ward",
+      "lga": "LGA Two",
+      "ward": "Ward 1",
+      "photo": "",
+      "phone": "",
+      "whatsapp": "",
+      "email": "",
+      "bio": "",
+      "order": 3
+    }
+  ]
+}

@@ -1,0 +1,349 @@
+{
+  "site": {
+    "title": "Party Name, Zonal Office",
+    "party": "Party Name",
+    "office": "Zonal Secretariat",
+    "logo": "",
+    "favicon": "",
+    "country_code": "234"
+  },
+  "theme": {
+    "ink": "#0e1420",
+    "paper": "#ffffff",
+    "alt": "#eef0f3",
+    "primary": "#1b3fbf",
+    "accent": "#ffc21a",
+    "display_font": "Big Shoulders Display",
+    "body_font": "Newsreader",
+    "display_weight": "900",
+    "base_size": 18,
+    "content_width": 1180,
+    "radius": 0,
+    "button_style": "solid",
+    "header_sticky": true,
+    "motion": true
+  },
+  "maintenance": {
+    "enabled": false,
+    "message": "Our new site is coming soon."
+  },
+  "notices": [
+    {
+      "text": "Placeholder notice: change or remove me in the admin.",
+      "link": "#events",
+      "level": "normal",
+      "start": "",
+      "end": ""
+    }
+  ],
+  "utility": {
+    "phone": "0800 000 0000",
+    "email": "office@example.org",
+    "social": [
+      {
+        "label": "Facebook",
+        "url": "#"
+      },
+      {
+        "label": "X",
+        "url": "#"
+      }
+    ]
+  },
+  "cta": {
+    "enabled": true,
+    "label": "Become a member",
+    "link": "#join"
+  },
+  "hero": {
+    "style": "split",
+    "kicker": "Placeholder: Zonal Secretariat",
+    "headline": "Your headline for the zone goes here",
+    "subhead": "One or two plain sentences on what this office does for members and residents.",
+    "bg": "",
+    "photo": "",
+    "overlay": 0.5,
+    "buttons": [
+      {
+        "label": "Find your office",
+        "link": "#offices",
+        "style": "solid"
+      },
+      {
+        "label": "Read the documents",
+        "link": "#documents",
+        "style": "outline"
+      }
+    ]
+  },
+  "finder": {
+    "enabled": true,
+    "title": "Find your local office",
+    "helper": "Choose your LGA to see the office and leaders near you.",
+    "button": "Show my office and leaders"
+  },
+  "numbers": [
+    {
+      "number": "00",
+      "label": "LGAs covered"
+    },
+    {
+      "number": "000",
+      "label": "Wards"
+    },
+    {
+      "number": "0,000",
+      "label": "Members"
+    },
+    {
+      "number": "00",
+      "label": "Meetings this year"
+    }
+  ],
+  "sections": [
+    {
+      "id": "about",
+      "enabled": true,
+      "title": "About this office",
+      "intro": "Placeholder intro.",
+      "nav": "About",
+      "space": "normal",
+      "width": "normal",
+      "columns": null,
+      "tint": false,
+      "bg": "",
+      "color": "",
+      "image": ""
+    },
+    {
+      "id": "structure",
+      "enabled": true,
+      "title": "How we are organized",
+      "intro": "",
+      "nav": "Structure",
+      "space": "normal",
+      "width": "normal",
+      "columns": null,
+      "tint": true,
+      "bg": "",
+      "color": "",
+      "image": ""
+    },
+    {
+      "id": "directory",
+      "enabled": true,
+      "title": "Leaders and contacts",
+      "intro": "Search by name or filter by LGA.",
+      "nav": "Leaders",
+      "space": "normal",
+      "width": "normal",
+      "columns": null,
+      "tint": false,
+      "bg": "",
+      "color": "",
+      "image": ""
+    },
+    {
+      "id": "offices",
+      "enabled": true,
+      "title": "Offices and map",
+      "intro": "Choose an LGA to find your nearest office.",
+      "nav": "Offices",
+      "space": "normal",
+      "width": "normal",
+      "columns": null,
+      "tint": true,
+      "bg": "",
+      "color": "",
+      "image": ""
+    },
+    {
+      "id": "news",
+      "enabled": true,
+      "title": "News and statements",
+      "intro": "",
+      "nav": "News",
+      "space": "normal",
+      "width": "normal",
+      "columns": null,
+      "tint": false,
+      "bg": "",
+      "color": "",
+      "image": ""
+    },
+    {
+      "id": "events",
+      "enabled": true,
+      "title": "Meetings and events",
+      "intro": "Past meetings hide automatically.",
+      "nav": "Events",
+      "space": "normal",
+      "width": "normal",
+      "columns": null,
+      "tint": true,
+      "bg": "",
+      "color": "",
+      "image": ""
+    },
+    {
+      "id": "documents",
+      "enabled": true,
+      "title": "Documents",
+      "intro": "Constitution, forms and manifesto.",
+      "nav": "Documents",
+      "space": "normal",
+      "width": "normal",
+      "columns": null,
+      "tint": false,
+      "bg": "",
+      "color": "",
+      "image": ""
+    },
+    {
+      "id": "join",
+      "enabled": true,
+      "title": "Become a member",
+      "intro": "Placeholder intro.",
+      "nav": "Join",
+      "space": "normal",
+      "width": "normal",
+      "columns": null,
+      "tint": true,
+      "bg": "",
+      "color": "",
+      "image": ""
+    },
+    {
+      "id": "faq",
+      "enabled": true,
+      "title": "Questions",
+      "intro": "",
+      "nav": "FAQ",
+      "space": "normal",
+      "width": "normal",
+      "columns": null,
+      "tint": false,
+      "bg": "",
+      "color": "",
+      "image": ""
+    }
+  ],
+  "coverage": {
+    "lga_label": "LGA",
+    "lgas": "LGA One\nLGA Two\nLGA Three\nLGA Four",
+    "levels": "Zone\nLGA\nWard"
+  },
+  "about": {
+    "body": "Placeholder paragraph about the office: its role, the area it covers, and who it serves.\nA second short paragraph goes here.",
+    "quote": "A short line from the zonal leadership.",
+    "image": ""
+  },
+  "structure": [
+    {
+      "name": "Zone",
+      "desc": "Placeholder: what the zonal office does."
+    },
+    {
+      "name": "LGA",
+      "desc": "Placeholder: what the LGA chapter does."
+    },
+    {
+      "name": "Ward",
+      "desc": "Placeholder: what ward leadership does."
+    }
+  ],
+  "directory": {
+    "show_search": true,
+    "show_lga": true,
+    "show_level": true,
+    "layout": "cards"
+  },
+  "forms": {
+    "join": {
+      "enabled": true,
+      "intro": "Fill the form and the office will contact you.",
+      "button": "Submit",
+      "success": "Thank you. The office will be in touch.",
+      "endpoint": "",
+      "format": "json",
+      "fields": [
+        {
+          "label": "Full name",
+          "name": "full_name",
+          "type": "text",
+          "required": true,
+          "options": ""
+        },
+        {
+          "label": "Phone",
+          "name": "phone",
+          "type": "tel",
+          "required": true,
+          "options": ""
+        },
+        {
+          "label": "Email",
+          "name": "email",
+          "type": "email",
+          "required": false,
+          "options": ""
+        },
+        {
+          "label": "Date of birth",
+          "name": "dob",
+          "type": "date",
+          "required": false,
+          "options": ""
+        },
+        {
+          "label": "LGA",
+          "name": "lga",
+          "type": "lga",
+          "required": true,
+          "options": ""
+        },
+        {
+          "label": "Ward",
+          "name": "ward",
+          "type": "text",
+          "required": false,
+          "options": ""
+        },
+        {
+          "label": "Occupation",
+          "name": "occupation",
+          "type": "text",
+          "required": false,
+          "options": ""
+        },
+        {
+          "label": "I agree to be contacted",
+          "name": "consent",
+          "type": "checkbox",
+          "required": true,
+          "options": ""
+        }
+      ]
+    }
+  },
+  "faq": [
+    {
+      "q": "Placeholder question?",
+      "a": "Placeholder answer."
+    }
+  ],
+  "sticky": {
+    "enabled": true,
+    "label": "Become a member"
+  },
+  "share": {
+    "enabled": true,
+    "text": "Party office website:"
+  },
+  "footer": {
+    "about": "Placeholder one-line description of the office.",
+    "contact": "Office address, phone and email go here.",
+    "links": [],
+    "legal": "Placeholder legal and registration text."
+  }
+}

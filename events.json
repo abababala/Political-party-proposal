@@ -1,0 +1,13 @@
+{
+  "items": [
+    {
+      "title": "Placeholder zonal meeting",
+      "date": "2027-01-15T16:00:00+01:00",
+      "location": "Venue, town",
+      "text": "Details go here.",
+      "rsvp": "",
+      "map": "",
+      "keep_past": false
+    }
+  ]
+}
